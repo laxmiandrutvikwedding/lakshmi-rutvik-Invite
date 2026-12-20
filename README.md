@@ -1,2 +1,2 @@
-# -lakshmi-rutvik-Invite
+# lakshmi-rutvik-Invite
 Laxmi &amp; Rutvik Wedding Invitation
